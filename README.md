@@ -24,5 +24,5 @@ The inspected notebook imports NumPy and Matplotlib. Open it in a Jupyter enviro
 [Scientific portfolio and research profile](https://github.com/auroraleso)
 
 <div align="center">
-<img src="docs/meow-carlo.svg" width="100%" alt="Meow Carlo: Monte Carlo supervisor. Five million events. Still waiting for dinner."/>
+<img src="docs/meow-lab-notes.svg" width="100%" alt="Meow Carlo: Monte Carlo supervisor. Five million events. Still waiting for dinner."/>
 </div>
